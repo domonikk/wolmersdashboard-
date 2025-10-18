@@ -69,7 +69,7 @@ const Lunch = () => {
   const monthlyTotal = totalCost * 20; // Assuming 20 school days per month
 
   return (
-    <div>
+    <Box sx={{ width: '100%', padding: 2 }}>
       <Box className="mb-6">
         <Typography variant="h4" className="font-bold text-foreground mb-2">
           Lunch Management
@@ -79,8 +79,28 @@ const Lunch = () => {
         </Typography>
       </Box>
 
-      <Grid container spacing={3}>
-        <Grid item xs={12} lg={6}>
+      <Grid 
+        container 
+        spacing={3}
+        sx={{
+          width: '100%',
+          margin: 0,
+          '& .MuiGrid-item': {
+            paddingTop: '24px',
+            paddingLeft: '24px',
+          }
+        }}
+      >
+        <Grid 
+          item 
+          xs={12} 
+          md={6} 
+          lg={6}
+          sx={{ 
+            width: '100%',
+            maxWidth: '100%'
+          }}
+        >
           <Card className="bg-card shadow-lg">
             <CardContent>
               <Box className="flex items-center gap-2 mb-4">
@@ -174,7 +194,16 @@ const Lunch = () => {
           </Card>
         </Grid>
 
-        <Grid item xs={12} lg={6}>
+        <Grid 
+          item 
+          xs={12} 
+          md={12} 
+          lg={6}
+          sx={{ 
+            width: '100%',
+            maxWidth: '100%'
+          }}
+        >
           <Card className="bg-card shadow-lg">
             <CardContent>
               <Typography variant="h6" className="font-semibold text-card-foreground mb-4">
@@ -256,7 +285,7 @@ const Lunch = () => {
           </Card>
         </Grid>
       </Grid>
-    </div>
+    </Box>
   );
 };
 

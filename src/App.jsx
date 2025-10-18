@@ -5,10 +5,10 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Layout from "./components/Layout";
 
-import Timetable from "./pages/Timetable";
+
 import Lunch from "./pages/Lunch";
-import Library from "./pages/Library";
-import NotFound from "./pages/NotFound";
+
+
 
 const queryClient = new QueryClient();
 
@@ -19,12 +19,10 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Navigate to="/timetable" replace />} />
-          <Route path="/timetable" element={<Layout><Timetable /></Layout>} />
+          
           <Route path="/lunch" element={<Layout><Lunch /></Layout>} />
-          <Route path="/library" element={<Layout><Library /></Layout>} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
+          
+         
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
